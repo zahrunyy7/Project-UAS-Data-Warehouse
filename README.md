@@ -45,7 +45,7 @@ Seluruh komponen tugas yang dipersyaratkan pada soal UAS dapat diakses langsung 
 | **4. File Excel Analisis Power BI**      | [`output/Analisis_Data_Warehouse_BI.xlsx`](output/Analisis_Data_Warehouse_BI.xlsx)       | 11 worksheet: Dashboard KPI, 6 Grafik, 6 Tabel OLAP, Data Dictionary & DAX           |
 | **5. Script Scraping, ETL & Verifikasi** | [`src/`](src/)                                                                           | Kode Python modular (`01_scrape_data.py` s.d. `05_build_ppt.py`)                     |
 | **6. File Presentasi (PPTX)**            | [`output/Presentasi_UAS_Data_Warehouse.pptx`](output/Presentasi_UAS_Data_Warehouse.pptx) | 10 slide paparan eksekutif & visualisasi analisis                                    |
-| **7. Video Presentasi YouTube**          | `[Tempel Link Video YouTube Anda di sini]`                                               | Presentasi + demo live dashboard Excel BI _(Public / Unlisted)_                      |
+| **7. Video Presentasi YouTube**          | `https://youtu.be/CbI4Hi3kAQU`                                                           | Presentasi + demo live dashboard Excel BI _(Public / Unlisted)_                      |
 
 ---
 
