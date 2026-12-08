@@ -8,7 +8,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-Kimball_Star_Schema-0F766E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Excel BI](https://img.shields.io/badge/Excel_BI-Power_Pivot_&_DAX-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Web Scraping](https://img.shields.io/badge/Scraping-BeautifulSoup4-2B5B84?style=for-the-badge)
-![Dataset](https://img.shields.io/badge/Clean_Records-499_(Min._250)-B45309?style=for-the-badge)
+![Dataset](<https://img.shields.io/badge/Clean_Records-499_(Min._250)-B45309?style=for-the-badge>)
 
 [Akses Cepat Penilaian](#-akses-cepat-deliverables-penilaian-dosen) •
 [Arsitektur & Star Schema](#-arsitektur-etl--kimball-star-schema) •
@@ -22,13 +22,13 @@
 
 ## 📋 Identitas Proyek Akademik
 
-| Keterangan | Detail |
-| :--- | :--- |
-| **Mata Kuliah** | Data Warehouse |
-| **Program Studi** | Bisnis Digital — Semester 4 |
-| **Dosen Pengampu** | Eka Yuniar, S.Kom., MMSI |
-| **Mahasiswa** | `[Nama Lengkap Mahasiswa]` (`NIM: [Isi NIM Anda]`) |
-| **Tanggal Pengumpulan** | 8 Desember 2026 |
+| Keterangan               | Detail                                                                                                           |
+| :----------------------- | :--------------------------------------------------------------------------------------------------------------- |
+| **Mata Kuliah**          | Data Warehouse                                                                                                   |
+| **Program Studi**        | Bisnis Digital — Semester 5                                                                                      |
+| **Dosen Pengampu**       | Eka Yuniar, S.Kom., MMSI                                                                                         |
+| **Mahasiswa**            | `Fatimah Azzahra` (`NIM: E42241976`)                                                                             |
+| **Tanggal Pengumpulan**  | 8 Desember 2026                                                                                                  |
 | **Sumber Data Scraping** | [CoffeeReview.com](https://www.coffeereview.com/review/) (25 halaman ulasan kopi spesialti global, Feb–Des 2026) |
 
 ---
@@ -37,23 +37,23 @@
 
 Seluruh komponen tugas yang dipersyaratkan pada soal UAS dapat diakses langsung melalui tautan berikut:
 
-| Komponen Tugas | Lokasi File / Tautan | Keterangan |
-| :--- | :--- | :--- |
-| **1. Dataset Mentah (Raw)** | [`data/raw/dataset_raw.csv`](data/raw/dataset_raw.csv) | **500** baris hasil *HTML web scraping* sebelum pembersihan |
-| **2. Dataset Bersih (Cleaned)** | [`data/processed/dataset_cleaned.csv`](data/processed/dataset_cleaned.csv) | **499** baris bersih unik (`>= 250` syarat minimum terpenuhi) |
-| **3. Data Warehouse (SQLite & CSV)** | [`data/warehouse/dw_specialty_coffee.sqlite`](data/warehouse/dw_specialty_coffee.sqlite) | Database Star Schema ([`sql/schema.sql`](sql/schema.sql)) + tabel `fact` & `dim` CSV |
-| **4. File Excel Analisis Power BI** | [`output/Analisis_Data_Warehouse_BI.xlsx`](output/Analisis_Data_Warehouse_BI.xlsx) | 11 worksheet: Dashboard KPI, 6 Grafik, 6 Tabel OLAP, Data Dictionary & DAX |
-| **5. Script Scraping, ETL & Verifikasi** | [`src/`](src/) | Kode Python modular (`01_scrape_data.py` s.d. `05_build_ppt.py`) |
-| **6. File Presentasi (PPTX)** | [`output/Presentasi_UAS_Data_Warehouse.pptx`](output/Presentasi_UAS_Data_Warehouse.pptx) | 10 slide paparan eksekutif & visualisasi analisis |
-| **7. Video Presentasi YouTube** | `[Tempel Link Video YouTube Anda di sini]` | Presentasi + demo live dashboard Excel BI *(Public / Unlisted)* |
+| Komponen Tugas                           | Lokasi File / Tautan                                                                     | Keterangan                                                                           |
+| :--------------------------------------- | :--------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------- |
+| **1. Dataset Mentah (Raw)**              | [`data/raw/dataset_raw.csv`](data/raw/dataset_raw.csv)                                   | **500** baris hasil _HTML web scraping_ sebelum pembersihan                          |
+| **2. Dataset Bersih (Cleaned)**          | [`data/processed/dataset_cleaned.csv`](data/processed/dataset_cleaned.csv)               | **499** baris bersih unik (`>= 250` syarat minimum terpenuhi)                        |
+| **3. Data Warehouse (SQLite & CSV)**     | [`data/warehouse/dw_specialty_coffee.sqlite`](data/warehouse/dw_specialty_coffee.sqlite) | Database Star Schema ([`sql/schema.sql`](sql/schema.sql)) + tabel `fact` & `dim` CSV |
+| **4. File Excel Analisis Power BI**      | [`output/Analisis_Data_Warehouse_BI.xlsx`](output/Analisis_Data_Warehouse_BI.xlsx)       | 11 worksheet: Dashboard KPI, 6 Grafik, 6 Tabel OLAP, Data Dictionary & DAX           |
+| **5. Script Scraping, ETL & Verifikasi** | [`src/`](src/)                                                                           | Kode Python modular (`01_scrape_data.py` s.d. `05_build_ppt.py`)                     |
+| **6. File Presentasi (PPTX)**            | [`output/Presentasi_UAS_Data_Warehouse.pptx`](output/Presentasi_UAS_Data_Warehouse.pptx) | 10 slide paparan eksekutif & visualisasi analisis                                    |
+| **7. Video Presentasi YouTube**          | `[Tempel Link Video YouTube Anda di sini]`                                               | Presentasi + demo live dashboard Excel BI _(Public / Unlisted)_                      |
 
 ---
 
-## 📊 Ringkasan Metrik Utama (*Executive Snapshot*)
+## 📊 Ringkasan Metrik Utama (_Executive Snapshot_)
 
-| Total Review Bersih | Roaster Aktif Unik | Rata-rata Rating | Rata-rata Harga / 100g | Pangsa Single-Origin | Skor Exceptional (95+) |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **499** *(dari 500 raw)* | **148** | **94.08** / 100 | **`$15.17` USD** | **74.1%** *(370 kopi)* | **40.7%** *(203 kopi)* |
+|   Total Review Bersih    | Roaster Aktif Unik | Rata-rata Rating | Rata-rata Harga / 100g |  Pangsa Single-Origin  | Skor Exceptional (95+) |
+| :----------------------: | :----------------: | :--------------: | :--------------------: | :--------------------: | :--------------------: |
+| **499** _(dari 500 raw)_ |      **148**       | **94.08** / 100  |    **`$15.17` USD**    | **74.1%** _(370 kopi)_ | **40.7%** _(203 kopi)_ |
 
 ---
 
@@ -69,7 +69,7 @@ flowchart LR
     D --> E["5. Reporting<br/>10-Slide PPTX &<br/>Video Presentasi YouTube"]
 ```
 
-### Model Dimensional (*Kimball Star Schema*)
+### Model Dimensional (_Kimball Star Schema_)
 
 > [!NOTE]
 > **Deklarasi Grain Eksplisit:** 1 baris pada `fact_coffee_review` merepresentasikan **1 ulasan kopi spesialti unik (`review_slug_nk`)** yang dirilis oleh **1 roaster** pada **1 bulan publikasi (`date_key`)**.
@@ -130,40 +130,40 @@ erDiagram
 <details>
 <summary><b>Klik untuk melihat Strategi Dimensi & Klasifikasi Measures</b></summary>
 
-* **`dim_date` (11 baris | Type 0 Static):** Mencakup 11 bulan aktif (`2026-02` hingga `2026-12`).
-* **`dim_roaster` (148 baris | SCD Type 1):** Mengelompokkan keaktifan roaster ke `High-Volume (10+)`, `Active (5-9)`, `Moderate (2-4)`, dan `Single Review (1)`.
-* **`dim_origin` (24 baris | SCD Type 1):** Hierarki `origin_region` → `origin_country` dan indikator `is_single_origin_flag`.
-* **`dim_coffee_profile` (84 baris | Junk Dimension):** Menggabungkan atribut kardinalitas rendah (`brew_category`, `flavor_family`, `rating_tier`, `price_tier`) beserta `price_tier_order` (`0–4`) untuk pengurutan logis di dashboard.
-* **Klasifikasi Measures:** `review_count`, `has_price_flag`, dan `descriptor_word_count` bersifat **Additive** (valid di-`SUM`), sedangkan `rating_score` dan `price_per_100g_usd` bersifat **Non-Additive** (wajib diagregasi memakai `AVG`/`MIN`/`MAX`).
+- **`dim_date` (11 baris | Type 0 Static):** Mencakup 11 bulan aktif (`2026-02` hingga `2026-12`).
+- **`dim_roaster` (148 baris | SCD Type 1):** Mengelompokkan keaktifan roaster ke `High-Volume (10+)`, `Active (5-9)`, `Moderate (2-4)`, dan `Single Review (1)`.
+- **`dim_origin` (24 baris | SCD Type 1):** Hierarki `origin_region` → `origin_country` dan indikator `is_single_origin_flag`.
+- **`dim_coffee_profile` (84 baris | Junk Dimension):** Menggabungkan atribut kardinalitas rendah (`brew_category`, `flavor_family`, `rating_tier`, `price_tier`) beserta `price_tier_order` (`0–4`) untuk pengurutan logis di dashboard.
+- **Klasifikasi Measures:** `review_count`, `has_price_flag`, dan `descriptor_word_count` bersifat **Additive** (valid di-`SUM`), sedangkan `rating_score` dan `price_per_100g_usd` bersifat **Non-Additive** (wajib diagregasi memakai `AVG`/`MIN`/`MAX`).
 
 </details>
 
 ---
 
-## 🧹 Audit Kualitas Data (*Before vs After Cleaning*)
+## 🧹 Audit Kualitas Data (_Before vs After Cleaning_)
 
 Data hasil scraping mentah mengandung inkonsistensi nyata yang diselesaikan di [`src/02_clean_and_etl.py`](src/02_clean_and_etl.py) (laporan lengkap: [`cleaning_report.md`](data/processed/cleaning_report.md)):
 
-| Aspek Kualitas Data | Sebelum Cleaning (Raw) | Sesudah Cleaning (Warehouse) | Tindakan ETL |
-| :--- | :---: | :---: | :--- |
-| **Total Baris Ulasan Kopi** | `500` | `499` | Deduplikasi `review_slug_nk` & `(roaster + coffee_name)` |
-| **Baris Duplikat (Quarantine)** | `—` | `1` | Dikarantina ke [`rejected_rows.csv`](data/processed/rejected_rows.csv) beserta alasannya |
-| **Harga Non-USD (7 Mata Uang)** | `137` | `0` | Konversi FX terstandarisasi (`NT$`, `Kč`, `£`, `SGD`, `AU$`, `HK$`) → USD |
-| **Satuan Berat Campuran** | `364 oz` / `134 g` | `496` (`USD/100g`) | Konversi `oz`/`g` ke gram, hitung `price_per_100g_usd` & perbaiki typo `` `$70/00` `` |
-| **Format Kapsul / Pod** | `3` | Flag `has_price_flag = 0` | Dipisah ke `brew_category = 'Capsule / Pod'` agar rata-rata/100g tidak bias |
-| **Ekstraksi Negara Asal (*Origin*)** | Teks tak terstruktur | `24` origin & `7` kawasan | Regex *parsing* nama negara & region dari judul dan catatan ulasan |
+| Aspek Kualitas Data                  | Sebelum Cleaning (Raw) | Sesudah Cleaning (Warehouse) | Tindakan ETL                                                                             |
+| :----------------------------------- | :--------------------: | :--------------------------: | :--------------------------------------------------------------------------------------- |
+| **Total Baris Ulasan Kopi**          |         `500`          |            `499`             | Deduplikasi `review_slug_nk` & `(roaster + coffee_name)`                                 |
+| **Baris Duplikat (Quarantine)**      |          `—`           |             `1`              | Dikarantina ke [`rejected_rows.csv`](data/processed/rejected_rows.csv) beserta alasannya |
+| **Harga Non-USD (7 Mata Uang)**      |         `137`          |             `0`              | Konversi FX terstandarisasi (`NT$`, `Kč`, `£`, `SGD`, `AU$`, `HK$`) → USD                |
+| **Satuan Berat Campuran**            |   `364 oz` / `134 g`   |      `496` (`USD/100g`)      | Konversi `oz`/`g` ke gram, hitung `price_per_100g_usd` & perbaiki typo `` `$70/00` ``    |
+| **Format Kapsul / Pod**              |          `3`           |  Flag `has_price_flag = 0`   | Dipisah ke `brew_category = 'Capsule / Pod'` agar rata-rata/100g tidak bias              |
+| **Ekstraksi Negara Asal (_Origin_)** |  Teks tak terstruktur  |  `24` origin & `7` kawasan   | Regex _parsing_ nama negara & region dari judul dan catatan ulasan                       |
 
 ---
 
 ## 📈 Rumusan Masalah, Operasi OLAP & Temuan Utama
 
-| No | Rumusan Masalah Bisnis | Operasi OLAP | Temuan Kuantitatif Utama | Implikasi Bisnis Digital |
-| :-: | :--- | :--- | :--- | :--- |
-| **1** | Origin & kawasan mana yang mendominasi pasar serta meraih skor tertinggi? | **Roll-up & Drill-down**<br>(`region` → `country`) | **Colombia** terbanyak (`104` / `20.8%`, skor `94.22`), disusul **Ethiopia** (`75` / `15.0%`, skor `94.20`). **Panama** meraih skor tertinggi (`95.54`), sementara **Indonesia** meraih skor `93.50` di harga sangat kompetitif (`` `$7.55/100g` ``). | Roastery & e-commerce kopi Indonesia memiliki daya saing *value-for-money* tinggi untuk diekspos di segmen global. |
-| **2** | Bagaimana tren rilis kopi, skor kualitas, dan harga antar bulan di tahun 2026? | **Roll-up & Slice**<br>(`year` → `quarter` → `month`) | Aktivitas rilis memuncak pada **September 2026** (`97` ulasan), **Agustus** (`78`), dan **November** (`74`). Skor kualitas stabil (`93.56–94.47`), harga rata-rata berkisar `` `$8.51–$20.44/100g` ``. | Peluncuran seri *micro-lot* dan kampanye pemasaran digital kopi spesialti optimal difokuskan pada periode Q3–Q4. |
-| **3** | Apakah skor rating lebih tinggi berbanding lurus dengan harga `USD/100g`? | **Dice**<br>(`rating_tier` × `price_tier`) | **Ya, korelasi positif kuat.** Tier *Exceptional (95+)* (`203` kopi) rata-rata berharga `` `$21.83/100g` `` — hampir **2x lipat** dibanding *Outstanding (93-94)* (`` `$10.94/100g` ``). | Peningkatan skor *cupping* menembus angka `95+` memberikan *pricing power* premium hingga dua kali lipat. |
-| **4** | Roaster mana yang paling aktif & bagaimana *positioning* harganya? | **Drill-down & Dice**<br>(`tier` → `roaster` × `price`) | Dari `148` roaster, `10` masuk tier *High-Volume (10+)*. **JBC Coffee Roasters** memimpin volume (`48` review, skor `94.75`, `` `$10.08/100g` ``), sedangkan **Paradise Roasters** (`27`, `95.07`, `` `$60.15/100g` ``) fokus segmen ultra-premium. | Pelaku bisnis kopi dapat memilih *positioning* jelas: *Value Quality Leader* (~`` `$10/100g` ``) atau *Ultra-Reserve Luxury* (`` `$60+/100g` ``). |
-| **5** | Profil rasa & metode seduh apa yang paling mendominasi pasar premium? | **Slice & Pivot**<br>(`flavor_family` × `brew_category`) | **Fruity & Berry** menguasai `56.9%` pasar (`284` review), sedangkan **Floral & Tea-Like** (`18.8%`) meraih skor tertinggi (`94.66`, `` `$22.88/100g` ``). **Filter / Pour-Over** mendominasi `87.2%` pasar. | Katalog e-commerce kopi sebaiknya menyediakan filter *Flavor Family* (*Fruity*, *Floral*, *Chocolate*) untuk memandu pembeli baru. |
+|  No   | Rumusan Masalah Bisnis                                                         | Operasi OLAP                                             | Temuan Kuantitatif Utama                                                                                                                                                                                                                              | Implikasi Bisnis Digital                                                                                                                          |
+| :---: | :----------------------------------------------------------------------------- | :------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **1** | Origin & kawasan mana yang mendominasi pasar serta meraih skor tertinggi?      | **Roll-up & Drill-down**<br>(`region` → `country`)       | **Colombia** terbanyak (`104` / `20.8%`, skor `94.22`), disusul **Ethiopia** (`75` / `15.0%`, skor `94.20`). **Panama** meraih skor tertinggi (`95.54`), sementara **Indonesia** meraih skor `93.50` di harga sangat kompetitif (`` `$7.55/100g` ``). | Roastery & e-commerce kopi Indonesia memiliki daya saing _value-for-money_ tinggi untuk diekspos di segmen global.                                |
+| **2** | Bagaimana tren rilis kopi, skor kualitas, dan harga antar bulan di tahun 2026? | **Roll-up & Slice**<br>(`year` → `quarter` → `month`)    | Aktivitas rilis memuncak pada **September 2026** (`97` ulasan), **Agustus** (`78`), dan **November** (`74`). Skor kualitas stabil (`93.56–94.47`), harga rata-rata berkisar `` `$8.51–$20.44/100g` ``.                                                | Peluncuran seri _micro-lot_ dan kampanye pemasaran digital kopi spesialti optimal difokuskan pada periode Q3–Q4.                                  |
+| **3** | Apakah skor rating lebih tinggi berbanding lurus dengan harga `USD/100g`?      | **Dice**<br>(`rating_tier` × `price_tier`)               | **Ya, korelasi positif kuat.** Tier _Exceptional (95+)_ (`203` kopi) rata-rata berharga `` `$21.83/100g` `` — hampir **2x lipat** dibanding _Outstanding (93-94)_ (`` `$10.94/100g` ``).                                                              | Peningkatan skor _cupping_ menembus angka `95+` memberikan _pricing power_ premium hingga dua kali lipat.                                         |
+| **4** | Roaster mana yang paling aktif & bagaimana _positioning_ harganya?             | **Drill-down & Dice**<br>(`tier` → `roaster` × `price`)  | Dari `148` roaster, `10` masuk tier _High-Volume (10+)_. **JBC Coffee Roasters** memimpin volume (`48` review, skor `94.75`, `` `$10.08/100g` ``), sedangkan **Paradise Roasters** (`27`, `95.07`, `` `$60.15/100g` ``) fokus segmen ultra-premium.   | Pelaku bisnis kopi dapat memilih _positioning_ jelas: _Value Quality Leader_ (~`` `$10/100g` ``) atau _Ultra-Reserve Luxury_ (`` `$60+/100g` ``). |
+| **5** | Profil rasa & metode seduh apa yang paling mendominasi pasar premium?          | **Slice & Pivot**<br>(`flavor_family` × `brew_category`) | **Fruity & Berry** menguasai `56.9%` pasar (`284` review), sedangkan **Floral & Tea-Like** (`18.8%`) meraih skor tertinggi (`94.66`, `` `$22.88/100g` ``). **Filter / Pour-Over** mendominasi `87.2%` pasar.                                          | Katalog e-commerce kopi sebaiknya menyediakan filter _Flavor Family_ (_Fruity_, _Floral_, _Chocolate_) untuk memandu pembeli baru.                |
 
 ---
 
@@ -248,6 +248,7 @@ Exceptional 95+ Rate    := DIVIDE(CALCULATE([Total Reviews], tbl_dim_coffee_prof
 ```
 
 Output pemeriksaan otomatis `python src/03_verify_warehouse.py`:
+
 ```text
 ALL COFFEE WAREHOUSE VERIFICATION CHECKS PASSED!
 - Clean & Fact rows     : 499
