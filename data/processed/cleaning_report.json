@@ -1,0 +1,28 @@
+{
+  "raw_profile": {
+    "raw_total_rows": 500,
+    "raw_non_usd_prices": 137,
+    "raw_capsule_or_pod_prices": 3,
+    "raw_ounce_units": 364,
+    "raw_gram_units": 134,
+    "raw_unique_price_formats": 271
+  },
+  "cleaning_summary": {
+    "raw_rows": 500,
+    "rejected_rows": 1,
+    "clean_rows": 499,
+    "retention_rate_pct": 99.8,
+    "unique_roasters": 148,
+    "unique_origins": 24,
+    "unique_months": 11,
+    "unique_coffee_profiles": 84,
+    "price_normalized_count": 496,
+    "price_coverage_pct": 99.4,
+    "avg_rating_score": 94.08,
+    "avg_price_per_100g_usd": 15.17,
+    "single_origin_count": 370
+  },
+  "reject_breakdown": {
+    "Duplicate (roaster_name + coffee_name) - kept latest": 1
+  }
+}

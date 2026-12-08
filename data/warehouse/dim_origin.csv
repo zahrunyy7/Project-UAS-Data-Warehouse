@@ -1,0 +1,25 @@
+﻿origin_key,origin_nk,origin_country,origin_region,is_single_origin_flag
+1,blend_multi,Blend / Multi-Origin,Multi-Origin / Blend,0
+2,brazil,Brazil,Latin America,1
+3,california_usa,California (USA),North America & Pacific,1
+4,colombia,Colombia,Latin America,1
+5,costa_rica,Costa Rica,Latin America,1
+6,ecuador,Ecuador,Latin America,1
+7,el_salvador,El Salvador,Latin America,1
+8,ethiopia,Ethiopia,Africa,1
+9,guatemala,Guatemala,Latin America,1
+10,hawaii_usa,Hawaii (USA),North America & Pacific,1
+11,honduras,Honduras,Latin America,1
+12,india_asia_other,Asia Other (India/Thailand/China),Asia-Pacific,1
+13,indonesia,Indonesia,Asia-Pacific,1
+14,jamaica_bolivia,Other Americas (Bolivia/Jamaica),Latin America,1
+15,kenya,Kenya,Africa,1
+16,mexico,Mexico,Latin America,1
+17,nicaragua,Nicaragua,Latin America,1
+18,panama,Panama,Latin America,1
+19,peru,Peru,Latin America,1
+20,rwanda_burundi,Rwanda & Burundi,Africa,1
+21,taiwan,Taiwan,Asia-Pacific,1
+22,tanzania_uganda,Tanzania & Uganda,Africa,1
+23,unspecified_blend,Blend / Unspecified Origin,Multi-Origin / Unspecified,0
+24,yemen,Yemen,Middle East & Africa,1

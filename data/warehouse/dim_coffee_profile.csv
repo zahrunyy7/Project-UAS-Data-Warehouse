@@ -1,0 +1,85 @@
+﻿coffee_profile_key,brew_category,flavor_family,rating_tier,price_tier,price_tier_order
+1,Capsule / Pod,Chocolate & Nutty,Very Good (90-92),Not Specified,0
+2,Capsule / Pod,Floral & Tea-Like,Outstanding (93-94),Not Specified,0
+3,Capsule / Pod,Fruity & Berry,Outstanding (93-94),Not Specified,0
+4,Cold Brew / RTD,Fruity & Berry,Exceptional (95+),Mid-Premium ($5-$10/100g),2
+5,Decaf,Chocolate & Nutty,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+6,Decaf,Chocolate & Nutty,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+7,Decaf,Citrus & Bright,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+8,Decaf,Citrus & Bright,Very Good (90-92),High-End ($10-$20/100g),3
+9,Decaf,Floral & Tea-Like,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+10,Decaf,Floral & Tea-Like,Outstanding (93-94),High-End ($10-$20/100g),3
+11,Decaf,Floral & Tea-Like,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+12,Decaf,Fruity & Berry,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+13,Decaf,Fruity & Berry,Outstanding (93-94),High-End ($10-$20/100g),3
+14,Decaf,Fruity & Berry,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+15,Decaf,Fruity & Berry,Very Good (90-92),High-End ($10-$20/100g),3
+16,Decaf,Spiced & Earthy,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+17,Decaf,Sweet & Caramel,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+18,Espresso,Chocolate & Nutty,Exceptional (95+),Mid-Premium ($5-$10/100g),2
+19,Espresso,Chocolate & Nutty,Outstanding (93-94),Value (<$5/100g),1
+20,Espresso,Chocolate & Nutty,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+21,Espresso,Chocolate & Nutty,Outstanding (93-94),High-End ($10-$20/100g),3
+22,Espresso,Chocolate & Nutty,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+23,Espresso,Chocolate & Nutty,Very Good (90-92),High-End ($10-$20/100g),3
+24,Espresso,Citrus & Bright,Outstanding (93-94),Value (<$5/100g),1
+25,Espresso,Citrus & Bright,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+26,Espresso,Citrus & Bright,Outstanding (93-94),High-End ($10-$20/100g),3
+27,Espresso,Citrus & Bright,Very Good (90-92),Value (<$5/100g),1
+28,Espresso,Citrus & Bright,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+29,Espresso,Floral & Tea-Like,Exceptional (95+),Mid-Premium ($5-$10/100g),2
+30,Espresso,Floral & Tea-Like,Exceptional (95+),Ultra-Reserve ($20+/100g),4
+31,Espresso,Floral & Tea-Like,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+32,Espresso,Floral & Tea-Like,Outstanding (93-94),High-End ($10-$20/100g),3
+33,Espresso,Fruity & Berry,Exceptional (95+),Value (<$5/100g),1
+34,Espresso,Fruity & Berry,Exceptional (95+),Mid-Premium ($5-$10/100g),2
+35,Espresso,Fruity & Berry,Outstanding (93-94),Value (<$5/100g),1
+36,Espresso,Fruity & Berry,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+37,Espresso,Fruity & Berry,Outstanding (93-94),High-End ($10-$20/100g),3
+38,Espresso,Fruity & Berry,Outstanding (93-94),Ultra-Reserve ($20+/100g),4
+39,Espresso,Fruity & Berry,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+40,Espresso,Spiced & Earthy,Exceptional (95+),Mid-Premium ($5-$10/100g),2
+41,Filter / Pour-Over,Chocolate & Nutty,Exceptional (95+),Mid-Premium ($5-$10/100g),2
+42,Filter / Pour-Over,Chocolate & Nutty,Exceptional (95+),High-End ($10-$20/100g),3
+43,Filter / Pour-Over,Chocolate & Nutty,Exceptional (95+),Ultra-Reserve ($20+/100g),4
+44,Filter / Pour-Over,Chocolate & Nutty,Outstanding (93-94),Value (<$5/100g),1
+45,Filter / Pour-Over,Chocolate & Nutty,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+46,Filter / Pour-Over,Chocolate & Nutty,Outstanding (93-94),High-End ($10-$20/100g),3
+47,Filter / Pour-Over,Chocolate & Nutty,Outstanding (93-94),Ultra-Reserve ($20+/100g),4
+48,Filter / Pour-Over,Chocolate & Nutty,Very Good (90-92),Value (<$5/100g),1
+49,Filter / Pour-Over,Chocolate & Nutty,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+50,Filter / Pour-Over,Chocolate & Nutty,Very Good (90-92),High-End ($10-$20/100g),3
+51,Filter / Pour-Over,Citrus & Bright,Exceptional (95+),Mid-Premium ($5-$10/100g),2
+52,Filter / Pour-Over,Citrus & Bright,Exceptional (95+),High-End ($10-$20/100g),3
+53,Filter / Pour-Over,Citrus & Bright,Exceptional (95+),Ultra-Reserve ($20+/100g),4
+54,Filter / Pour-Over,Citrus & Bright,Outstanding (93-94),Value (<$5/100g),1
+55,Filter / Pour-Over,Citrus & Bright,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+56,Filter / Pour-Over,Citrus & Bright,Outstanding (93-94),High-End ($10-$20/100g),3
+57,Filter / Pour-Over,Citrus & Bright,Outstanding (93-94),Ultra-Reserve ($20+/100g),4
+58,Filter / Pour-Over,Citrus & Bright,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+59,Filter / Pour-Over,Citrus & Bright,Very Good (90-92),High-End ($10-$20/100g),3
+60,Filter / Pour-Over,Floral & Tea-Like,Exceptional (95+),Value (<$5/100g),1
+61,Filter / Pour-Over,Floral & Tea-Like,Exceptional (95+),Mid-Premium ($5-$10/100g),2
+62,Filter / Pour-Over,Floral & Tea-Like,Exceptional (95+),High-End ($10-$20/100g),3
+63,Filter / Pour-Over,Floral & Tea-Like,Exceptional (95+),Ultra-Reserve ($20+/100g),4
+64,Filter / Pour-Over,Floral & Tea-Like,Outstanding (93-94),Value (<$5/100g),1
+65,Filter / Pour-Over,Floral & Tea-Like,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+66,Filter / Pour-Over,Floral & Tea-Like,Outstanding (93-94),High-End ($10-$20/100g),3
+67,Filter / Pour-Over,Floral & Tea-Like,Outstanding (93-94),Ultra-Reserve ($20+/100g),4
+68,Filter / Pour-Over,Floral & Tea-Like,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+69,Filter / Pour-Over,Fruity & Berry,Exceptional (95+),Mid-Premium ($5-$10/100g),2
+70,Filter / Pour-Over,Fruity & Berry,Exceptional (95+),High-End ($10-$20/100g),3
+71,Filter / Pour-Over,Fruity & Berry,Exceptional (95+),Ultra-Reserve ($20+/100g),4
+72,Filter / Pour-Over,Fruity & Berry,Outstanding (93-94),Value (<$5/100g),1
+73,Filter / Pour-Over,Fruity & Berry,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+74,Filter / Pour-Over,Fruity & Berry,Outstanding (93-94),High-End ($10-$20/100g),3
+75,Filter / Pour-Over,Fruity & Berry,Outstanding (93-94),Ultra-Reserve ($20+/100g),4
+76,Filter / Pour-Over,Fruity & Berry,Very Good (90-92),Value (<$5/100g),1
+77,Filter / Pour-Over,Fruity & Berry,Very Good (90-92),Mid-Premium ($5-$10/100g),2
+78,Filter / Pour-Over,Fruity & Berry,Very Good (90-92),High-End ($10-$20/100g),3
+79,Filter / Pour-Over,Fruity & Berry,Very Good (90-92),Ultra-Reserve ($20+/100g),4
+80,Filter / Pour-Over,Spiced & Earthy,Good (<90),Mid-Premium ($5-$10/100g),2
+81,Filter / Pour-Over,Spiced & Earthy,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+82,Filter / Pour-Over,Sweet & Caramel,Exceptional (95+),Ultra-Reserve ($20+/100g),4
+83,Filter / Pour-Over,Sweet & Caramel,Outstanding (93-94),Mid-Premium ($5-$10/100g),2
+84,Filter / Pour-Over,Sweet & Caramel,Outstanding (93-94),High-End ($10-$20/100g),3

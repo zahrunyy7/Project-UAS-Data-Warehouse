@@ -1,0 +1,12 @@
+﻿date_key,year_month,year,quarter,month_num,month_name,season_label
+20260201,2026-02,2026,Q1,2,February,Q1 (Jan-Mar)
+20260301,2026-03,2026,Q1,3,March,Q1 (Jan-Mar)
+20260401,2026-04,2026,Q2,4,April,Q2 (Apr-Jun)
+20260501,2026-05,2026,Q2,5,May,Q2 (Apr-Jun)
+20260601,2026-06,2026,Q2,6,June,Q2 (Apr-Jun)
+20260701,2026-07,2026,Q3,7,July,Q3 (Jul-Sep)
+20260801,2026-08,2026,Q3,8,August,Q3 (Jul-Sep)
+20260901,2026-09,2026,Q3,9,September,Q3 (Jul-Sep)
+20261001,2026-10,2026,Q4,10,October,Q4 (Oct-Dec)
+20261101,2026-11,2026,Q4,11,November,Q4 (Oct-Dec)
+20261201,2026-12,2026,Q4,12,December,Q4 (Oct-Dec)
